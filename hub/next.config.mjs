@@ -10,6 +10,8 @@ const nextConfig = {
         { source: "/rawasi/:path((?!assets).*)", destination: "/sites/rawasi/:path/index.html" },
         { source: "/ohoud-albar", destination: "/sites/ohoud-albar/index.html" },
         { source: "/ohoud-albar/:path((?!assets).*)", destination: "/sites/ohoud-albar/:path/index.html" },
+        { source: "/muathalsiyat", destination: "/sites/muathalsiyat/index.html" },
+        { source: "/muathalsiyat/:path((?!assets).*)", destination: "/sites/muathalsiyat/:path/index.html" },
       ],
     };
   },
