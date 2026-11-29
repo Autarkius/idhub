@@ -8,6 +8,8 @@ const nextConfig = {
       beforeFiles: [
         { source: "/rawasi", destination: "/sites/rawasi/index.html" },
         { source: "/rawasi/:path((?!assets).*)", destination: "/sites/rawasi/:path/index.html" },
+        { source: "/ohoud-albar", destination: "/sites/ohoud-albar/index.html" },
+        { source: "/ohoud-albar/:path((?!assets).*)", destination: "/sites/ohoud-albar/:path/index.html" },
       ],
     };
   },
