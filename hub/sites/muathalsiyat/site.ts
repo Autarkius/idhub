@@ -16,7 +16,7 @@ const brand = {
 };
 
 const items: [string, string][] = [
-  ["ڤيلا مضاوي", "v-majlis.jpg"],
+  ["ڤيلا مضاوي", "v-detail.jpg"],
   ["مقهى زاوية", "z1.jpg"],
   ["مقهى أُوتاكو", "o1.jpg"],
   ["مقهى NOTTE", "n1.jpg"],
