@@ -8,7 +8,7 @@ const theme = generateTheme("#B58E5E");
 
 const brand = {
   name: "مُعاذ السّياط | تصميم داخلي",
-  logo: "/sites/muathalsiyat/brand/logo.svg",
+  logo: "/sites/muathalsiyat/brand/logo.png",
   logoWidth: 60,
   logoHeight: 60,
   title: "مُعاذ السّياط للتصميم الداخلي | الجوف",
