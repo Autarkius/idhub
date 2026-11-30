@@ -168,3 +168,6 @@ select{appearance:none;-webkit-appearance:none;background:transparent url("data:
 .brand-logo{display:block;height:40px;width:auto;flex:none}.ft-brand .brand-logo{height:46px}
 
 .brand-logo{width:auto;height:40px}.brand-t b{font-family:var(--fn);letter-spacing:.02em}
+.hero .eyebrow,.ph-in .eyebrow,.sec-dark .eyebrow,.cta .eyebrow,.ct-info .eyebrow{color:var(--gold2)}
+.hero .eyebrow:before,.ph-in .eyebrow:before,.sec-dark .eyebrow:before,.cta .eyebrow:before{background:var(--gold2)}
+.sec-dark .svc-n,.sec-dark .lnk,.cta .lnk{color:var(--gold2)}.sec-dark .svc-ar:before{background:var(--gold2)}
