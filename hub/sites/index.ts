@@ -30,19 +30,20 @@ import { site as site24 } from "./karma-alsaegh/site";
 import { site as site25 } from "./maged/site";
 import { site as site26 } from "./marah-zenah/site";
 import { site as site27 } from "./maryam_tm/site";
-import { site as site28 } from "./mn-design/site";
-import { site as site29 } from "./moaz/site";
-import { site as site30 } from "./moza/site";
-import { site as site31 } from "./muathalsiyat/site";
-import { site as site32 } from "./nourah-alfalih/site";
-import { site as site33 } from "./ohoud-albar/site";
-import { site as site34 } from "./r-design79/site";
-import { site as site35 } from "./rahav_id/site";
-import { site as site36 } from "./rawasi/site";
-import { site as site37 } from "./reem-design9/site";
-import { site as site38 } from "./sara/site";
-import { site as site39 } from "./wejdan-home/site";
-import { site as site40 } from "./zaininterior/site";
+import { site as site28 } from "./mf-design/site";
+import { site as site29 } from "./mn-design/site";
+import { site as site30 } from "./moaz/site";
+import { site as site31 } from "./moza/site";
+import { site as site32 } from "./muathalsiyat/site";
+import { site as site33 } from "./nourah-alfalih/site";
+import { site as site34 } from "./ohoud-albar/site";
+import { site as site35 } from "./r-design79/site";
+import { site as site36 } from "./rahav_id/site";
+import { site as site37 } from "./rawasi/site";
+import { site as site38 } from "./reem-design9/site";
+import { site as site39 } from "./sara/site";
+import { site as site40 } from "./wejdan-home/site";
+import { site as site41 } from "./zaininterior/site";
 
 export const sites: Record<string, SiteData> = {
   "abeer": site0,
@@ -73,19 +74,20 @@ export const sites: Record<string, SiteData> = {
   "maged": site25,
   "marah-zenah": site26,
   "maryam_tm": site27,
-  "mn-design": site28,
-  "moaz": site29,
-  "moza": site30,
-  "muathalsiyat": site31,
-  "nourah-alfalih": site32,
-  "ohoud-albar": site33,
-  "r-design79": site34,
-  "rahav_id": site35,
-  "rawasi": site36,
-  "reem-design9": site37,
-  "sara": site38,
-  "wejdan-home": site39,
-  "zaininterior": site40,
+  "mf-design": site28,
+  "mn-design": site29,
+  "moaz": site30,
+  "moza": site31,
+  "muathalsiyat": site32,
+  "nourah-alfalih": site33,
+  "ohoud-albar": site34,
+  "r-design79": site35,
+  "rahav_id": site36,
+  "rawasi": site37,
+  "reem-design9": site38,
+  "sara": site39,
+  "wejdan-home": site40,
+  "zaininterior": site41,
 };
 
 export const siteList = Object.entries(sites).map(([slug, site]) => ({ slug, site }));

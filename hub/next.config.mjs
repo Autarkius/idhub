@@ -12,6 +12,8 @@ const nextConfig = {
         { source: "/ohoud-albar/:path((?!assets).*)", destination: "/sites/ohoud-albar/:path/index.html" },
         { source: "/muathalsiyat", destination: "/sites/muathalsiyat/index.html" },
         { source: "/muathalsiyat/:path((?!assets).*)", destination: "/sites/muathalsiyat/:path/index.html" },
+        { source: "/mf-design", destination: "/sites/mf-design/index.html" },
+        { source: "/mf-design/:path((?!assets).*)", destination: "/sites/mf-design/:path/index.html" },
       ],
     };
   },
