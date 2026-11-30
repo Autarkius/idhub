@@ -14,6 +14,8 @@ const nextConfig = {
         { source: "/muathalsiyat/:path((?!assets).*)", destination: "/sites/muathalsiyat/:path/index.html" },
         { source: "/mf-design", destination: "/sites/mf-design/index.html" },
         { source: "/mf-design/:path((?!assets).*)", destination: "/sites/mf-design/:path/index.html" },
+        { source: "/fay", destination: "/sites/fay/index.html" },
+        { source: "/fay/:path((?!assets).*)", destination: "/sites/fay/:path/index.html" },
       ],
     };
   },

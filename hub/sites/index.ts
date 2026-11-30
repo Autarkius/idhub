@@ -16,34 +16,35 @@ import { site as site10 } from "./deemah/site";
 import { site as site11 } from "./done-interior/site";
 import { site as site12 } from "./fadhilah-vivid/site";
 import { site as site13 } from "./faten/site";
-import { site as site14 } from "./foz-272/site";
-import { site as site15 } from "./gad-esign/site";
-import { site as site16 } from "./ghaidaa/site";
-import { site as site17 } from "./hams2014/site";
-import { site as site18 } from "./hanadi-design/site";
-import { site as site19 } from "./hayat-alhazzaa/site";
-import { site as site20 } from "./hnerz/site";
-import { site as site21 } from "./hossah-alfraih/site";
-import { site as site22 } from "./huda/site";
-import { site as site23 } from "./juna/site";
-import { site as site24 } from "./karma-alsaegh/site";
-import { site as site25 } from "./maged/site";
-import { site as site26 } from "./marah-zenah/site";
-import { site as site27 } from "./maryam_tm/site";
-import { site as site28 } from "./mf-design/site";
-import { site as site29 } from "./mn-design/site";
-import { site as site30 } from "./moaz/site";
-import { site as site31 } from "./moza/site";
-import { site as site32 } from "./muathalsiyat/site";
-import { site as site33 } from "./nourah-alfalih/site";
-import { site as site34 } from "./ohoud-albar/site";
-import { site as site35 } from "./r-design79/site";
-import { site as site36 } from "./rahav_id/site";
-import { site as site37 } from "./rawasi/site";
-import { site as site38 } from "./reem-design9/site";
-import { site as site39 } from "./sara/site";
-import { site as site40 } from "./wejdan-home/site";
-import { site as site41 } from "./zaininterior/site";
+import { site as site14 } from "./fay/site";
+import { site as site15 } from "./foz-272/site";
+import { site as site16 } from "./gad-esign/site";
+import { site as site17 } from "./ghaidaa/site";
+import { site as site18 } from "./hams2014/site";
+import { site as site19 } from "./hanadi-design/site";
+import { site as site20 } from "./hayat-alhazzaa/site";
+import { site as site21 } from "./hnerz/site";
+import { site as site22 } from "./hossah-alfraih/site";
+import { site as site23 } from "./huda/site";
+import { site as site24 } from "./juna/site";
+import { site as site25 } from "./karma-alsaegh/site";
+import { site as site26 } from "./maged/site";
+import { site as site27 } from "./marah-zenah/site";
+import { site as site28 } from "./maryam_tm/site";
+import { site as site29 } from "./mf-design/site";
+import { site as site30 } from "./mn-design/site";
+import { site as site31 } from "./moaz/site";
+import { site as site32 } from "./moza/site";
+import { site as site33 } from "./muathalsiyat/site";
+import { site as site34 } from "./nourah-alfalih/site";
+import { site as site35 } from "./ohoud-albar/site";
+import { site as site36 } from "./r-design79/site";
+import { site as site37 } from "./rahav_id/site";
+import { site as site38 } from "./rawasi/site";
+import { site as site39 } from "./reem-design9/site";
+import { site as site40 } from "./sara/site";
+import { site as site41 } from "./wejdan-home/site";
+import { site as site42 } from "./zaininterior/site";
 
 export const sites: Record<string, SiteData> = {
   "abeer": site0,
@@ -60,34 +61,35 @@ export const sites: Record<string, SiteData> = {
   "done-interior": site11,
   "fadhilah-vivid": site12,
   "faten": site13,
-  "foz-272": site14,
-  "gad-esign": site15,
-  "ghaidaa": site16,
-  "hams2014": site17,
-  "hanadi-design": site18,
-  "hayat-alhazzaa": site19,
-  "hnerz": site20,
-  "hossah-alfraih": site21,
-  "huda": site22,
-  "juna": site23,
-  "karma-alsaegh": site24,
-  "maged": site25,
-  "marah-zenah": site26,
-  "maryam_tm": site27,
-  "mf-design": site28,
-  "mn-design": site29,
-  "moaz": site30,
-  "moza": site31,
-  "muathalsiyat": site32,
-  "nourah-alfalih": site33,
-  "ohoud-albar": site34,
-  "r-design79": site35,
-  "rahav_id": site36,
-  "rawasi": site37,
-  "reem-design9": site38,
-  "sara": site39,
-  "wejdan-home": site40,
-  "zaininterior": site41,
+  "fay": site14,
+  "foz-272": site15,
+  "gad-esign": site16,
+  "ghaidaa": site17,
+  "hams2014": site18,
+  "hanadi-design": site19,
+  "hayat-alhazzaa": site20,
+  "hnerz": site21,
+  "hossah-alfraih": site22,
+  "huda": site23,
+  "juna": site24,
+  "karma-alsaegh": site25,
+  "maged": site26,
+  "marah-zenah": site27,
+  "maryam_tm": site28,
+  "mf-design": site29,
+  "mn-design": site30,
+  "moaz": site31,
+  "moza": site32,
+  "muathalsiyat": site33,
+  "nourah-alfalih": site34,
+  "ohoud-albar": site35,
+  "r-design79": site36,
+  "rahav_id": site37,
+  "rawasi": site38,
+  "reem-design9": site39,
+  "sara": site40,
+  "wejdan-home": site41,
+  "zaininterior": site42,
 };
 
 export const siteList = Object.entries(sites).map(([slug, site]) => ({ slug, site }));
