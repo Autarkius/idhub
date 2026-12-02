@@ -172,4 +172,4 @@ select{appearance:none;-webkit-appearance:none;background:transparent url("data:
 .sec-dark .svc-n,.sec-dark .lnk,.cta .lnk{color:var(--gold2)}.sec-dark .svc-ar:before{background:var(--gold2)}
 .pj-gal img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .brand-logo{width:auto;height:40px}.brand-t b{font-family:var(--fn);letter-spacing:.02em}
-.brand-logo{border-radius:50%;object-fit:cover;width:44px;height:44px}.ft-brand .brand-logo{width:52px;height:52px}
+.brand-logo{border-radius:10px;object-fit:cover;width:44px;height:44px}.ft-brand .brand-logo{width:52px;height:52px}
