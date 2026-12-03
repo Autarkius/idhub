@@ -3,7 +3,7 @@ import { generateTheme } from "@/lib/generate-theme";
 
 // ===== Hessah Alsanat | حصة الصنّات للتصميم الداخلي (نموذج موقع) =====
 // الموقع ملفات HTML ثابتة في public/sites/hessah-alsanat، وبيتفتح على /hessah-alsanat عن طريق rewrites في next.config.mjs.
-const theme = generateTheme("#9A5440");
+const theme = generateTheme("#b08c4e");
 
 const brand = {
   name: "Hessah Alsanat | تصميم داخلي",
