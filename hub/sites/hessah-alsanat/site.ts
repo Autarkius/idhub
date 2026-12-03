@@ -14,13 +14,13 @@ const brand = {
   description: "حصة الصنّات: مصممة داخلية، مساحات جميلة وحياة أجمل. تصميم داخلي وتأثيث وإشراف وتنفيذ.",
 };
 
-const items: [string, string][] = [];
+const items: [string, string][] = [["مساحات جميلة، حياة أجمل", "hero.jpg"]];
 const projects: Project[] = items.map(([name, img], i) => ({
   slug: `project-${i + 1}`,
   name,
   category: "سكني",
   image: `/sites/hessah-alsanat/assets/img/${img}`,
-  href: "/hessah-alsanat/projects",
+  href: "/hessah-alsanat/tips",
 }));
 
 const contact: Contact = {
