@@ -18,6 +18,8 @@ const nextConfig = {
         { source: "/atheer-interiors/:path((?!assets).*)", destination: "/sites/atheer-interiors/:path/index.html" },
         { source: "/fay", destination: "/sites/fay/index.html" },
         { source: "/fay/:path((?!assets).*)", destination: "/sites/fay/:path/index.html" },
+        { source: "/hessah-alsanat", destination: "/sites/hessah-alsanat/index.html" },
+        { source: "/hessah-alsanat/:path((?!assets).*)", destination: "/sites/hessah-alsanat/:path/index.html" },
       ],
     };
   },
