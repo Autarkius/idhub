@@ -24,6 +24,7 @@ import { site as site18 } from "./ghaidaa/site";
 import { site as site19 } from "./hams2014/site";
 import { site as site20 } from "./hanadi-design/site";
 import { site as site21 } from "./hayat-alhazzaa/site";
+import { site as siteSH } from "./shaima-alabbadi/site";
 import { site as site22 } from "./hessah-alsanat/site";
 import { site as site23 } from "./hnerz/site";
 import { site as site24 } from "./hossah-alfraih/site";
@@ -72,6 +73,7 @@ export const sites: Record<string, SiteData> = {
   "hanadi-design": site20,
   "hayat-alhazzaa": site21,
   "hessah-alsanat": site22,
+  "shaima-alabbadi": siteSH,
   "hnerz": site23,
   "hossah-alfraih": site24,
   "huda": site25,

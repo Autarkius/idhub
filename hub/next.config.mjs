@@ -20,6 +20,8 @@ const nextConfig = {
         { source: "/fay/:path((?!assets).*)", destination: "/sites/fay/:path/index.html" },
         { source: "/hessah-alsanat", destination: "/sites/hessah-alsanat/index.html" },
         { source: "/hessah-alsanat/:path((?!assets).*)", destination: "/sites/hessah-alsanat/:path/index.html" },
+        { source: "/shaima-alabbadi", destination: "/sites/shaima-alabbadi/index.html" },
+        { source: "/shaima-alabbadi/:path((?!assets).*)", destination: "/sites/shaima-alabbadi/:path/index.html" },
       ],
     };
   },
